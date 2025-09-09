@@ -1,0 +1,12 @@
+/* Global font */
+* { font-family: 'Inter', sans-serif; }
+
+/* Custom utilities moved from index.html */
+.gradient-bg { background: linear-gradient(135deg, #111111 0%, #333333 100%); }
+.skill-card { transition: all 0.3s ease; }
+.skill-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04); }
+.nav-link { position: relative; transition: color 0.3s ease; }
+.nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 0; background-color: #000000; transition: width 0.3s ease; }
+.nav-link:hover::after { width: 100%; }
+.section-fade { opacity: 0; transform: translateY(30px); animation: fadeInUp 0.8s ease forwards; }
+@keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
